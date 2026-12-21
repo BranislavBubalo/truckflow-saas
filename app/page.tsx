@@ -809,6 +809,22 @@ export default function HomePage() {
             >
               fleetexpedite.io →
             </a>
+            <div style={{ marginTop: 10 }}>
+              <span style={{ color: "var(--ink-200)", fontSize: 16 }}>
+                Need a dash cam for your truck?{" "}
+              </span>
+              <a
+                href="https://www.expeditecam.com/"
+                style={{
+                  color: "var(--orange)",
+                  fontSize: 16,
+                  fontWeight: 600,
+                  marginLeft: 4,
+                }}
+              >
+                Dash cam, $19 a month →
+              </a>
+            </div>
           </div>
         </section>
 
@@ -852,6 +868,12 @@ export default function HomePage() {
               style={{ color: "var(--ink-300)", marginLeft: 18 }}
             >
               For drivers
+            </a>
+            <a
+              href="https://www.expeditecam.com/"
+              style={{ color: "var(--ink-300)", marginLeft: 18 }}
+            >
+              Dash cam
             </a>
           </div>
         </footer>
